@@ -51,6 +51,7 @@ modules:
           url: https://netbeans.apache.org/download/index.html
           version-pattern: Apache NetBeans ([0-9.]+)
           url-template: https://archive.apache.org/dist/netbeans/netbeans/$version/netbeans-$version-bin.zip
+          release-url-template: https://github.com/apache/netbeans/releases/tag/$version
       - type: file
         path: org.apache.netbeans.metainfo.xml
       - type: file
